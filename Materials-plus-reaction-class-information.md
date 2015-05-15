@@ -14,3 +14,11 @@ The reactions page mentions such vague terms as "beryllium-bearing gem" or "magn
     4. Goshenites
     5. Aquamarines
     6. Emeralds
+* Silicon-bearing boulders include:
+    1. Andesite
+    2. Olivine
+    3. Hornblende
+    4. Serpentine
+    5. Orthoclase
+    6. Microcline
+    7. Mica
